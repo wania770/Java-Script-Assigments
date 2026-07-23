@@ -24,7 +24,6 @@ console.log = ($subject)
 alert(18)
 var studentAge =17
 console.log = (studentAge)
-
 // question #5
 alert("pizza \n pizz \n piz \n pi \n p \n")
 
